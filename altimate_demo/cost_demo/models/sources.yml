@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: COST_DEMO
+    schema: RAW
+    tables:
+      - name: orders
